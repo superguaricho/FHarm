@@ -1,0 +1,4 @@
+packages: ./FHarm.cabal ./instant-generics/instant-generics.cabal ./haskore-0.2.0.8/haskore.cabal
+
+-- package hashable
+--   ghc-options: -optl-no-pie
